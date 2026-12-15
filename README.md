@@ -1,57 +1,76 @@
+<a id="top"></a>
+<a id="maxiaobang-wechat-cover"></a>
+
+<p align="center">
+  <img src="docs/header.webp" width="100%" alt="马小帮公众号封面 Skill · Maxiaobang WeChat Cover。左边是土豆姐文章的原刊头图，右边是用 Skill 另画的方形转发卡。">
+</p>
+
 <div align="center">
 
-# Maxiaobang WeChat Cover
+**贴一篇文章，或用一句话描述画面。一次生成公众号头图和 1:1 转发卡。**
 
-**马小帮公众号封面 Skill**
-
-给它一篇文章，或者一句画面描述。一次做出公众号横版头图和 1∶1 转发卡。
-
-[快速安装](#install) · [复制指令](#try) · [效果展示](#showcase) · [常见问题](#faq) · [MIT 许可证](LICENSE)
-
-<img src="maxiaobang-wechat-cover/assets/duel/wide.png" alt="同桌答题横图，橙色机器人埋头写，青蓝色机器人握着铅笔偷瞄" width="375"> &nbsp; <img src="maxiaobang-wechat-cover/assets/duel/square.png" alt="同桌答题方卡，蓝色机器人从右上方探头看向左下方的笔尖" width="160">
-
-*同一份资料，两个 AI 谁答得更好？*
+[实发封面](#published)　·　[12 组演示](#showcase)　·　[安装到 Codex](#install)　·　[复制指令](#try)　·　[常见问题](#faq)
 
 </div>
 
-很多时候，文章已经写完了，最难的却是想出一张让人愿意点开的封面。写 AI 模型对比，脑子里马上冒出来的可能是两个机器人并排站着。可它们在干什么？
+**Maxiaobang WeChat Cover** 是我根据「马小帮」公众号的封面创作经验整理的 AI Skill。它会从文章里挑一个适合画出来的细节，再为横图和方卡分别构图。
 
-这篇稿子里有个细节。作者建议把同一份公开资料交给两个模型，比较它们的回答。于是，两个机器人就成了同桌。一个写得铅笔屑乱飞，另一个笔还悬着，眼睛已经瞟到隔壁的答卷上了。
+比如上面这篇[「土豆姐」AI 提示词](https://mp.weixin.qq.com/s/2p142gCf0t7R5kLyBOkiEg)，正文有 8 段提示词，封面只用了第一段里的一句话。
 
-我把自己给「马小帮」公众号做封面时常用的方法整理成了这个 Skill。**从原文挑一个有意思的瞬间，把它画出来，再为转发卡换一次镜头。** 如果你已经想好了画面，直接说想画什么就行。
+> 先别急着给攻略，像采访一样问我三个最影响安排的问题。
 
-> [!NOTE]
-> 这是给 AI 助手使用的创作技能。出图需要助手具备图片生成能力。只有文字模型时，也能先拿到两份绘图提示词，带到你常用的绘图工具里使用。
+平时是人问 AI，这回轮到 AI 把话筒递过来了。横图里，女孩在左，气泡在右。如果只裁中间，剩下的主角就成了话筒。**方卡换了个镜头**，气泡从右上角探出来，女孩抬头，两张脸和那支话筒都在。
 
-## 一次得到什么
+<a id="published"></a>
 
-| 成品 | 默认尺寸 | 构图重点 |
-| --- | --- | --- |
-| 公众号横版头图 | 900 × 383 PNG | 交代谁在做什么，画面里发生了什么变化 |
-| 方形转发卡 | 900 × 900 PNG | 重新安排远近和上下位置，让动作在小图里也能看清 |
+## 马小帮公众号 · 13 张实发封面
 
-- **根据文章设计**。支持正文、助手能读取的文件或链接。长文或工具合集会挑一个代表性细节。
-- **直接按描述画**。可以只给一句话，也可以把主体、动作、配色、留白和禁用元素说清楚。
-- **文章和想法一起给**。以你的画面要求为先，结合正文检查有没有夸大功能、漏掉条件。
-- **只改一张**。已满意的横图可以保留，只补方卡。也能单独改表情、视线或构图。
-- **默认无字，不预设画风**。想做安静的水彩画、简洁的平面图，或者想加一句标题，都可以直接说明。
-- **方便复用**。在能写文件的环境里，按规范保留生成原图、成图、提示词、中文替代文字和缩略图。
+这些是我在公众号用过的头图，也是这套 Skill 的灵感来源。比如写图片压缩，我让一把夹子挤出了鹦鹉照片里的像素。写电脑追剧，就让看得入迷的白猫从屏幕里探出头。
+
+<p align="center">
+  <img src="docs/history/squoosh.webp" width="49%" alt="Squoosh 图片压缩，巨夹压紧鹦鹉照片，彩色像素从左边挤出来" title="Squoosh 图片压缩"> <img src="docs/history/drama-cat.webp" width="49%" alt="在电脑上看短剧，白猫趴在显示器边缘，背后还播着古装剧" title="在电脑上看短剧"><br>
+  <img src="docs/history/audio-pingpong.webp" width="49%" alt="AI 听声辨球，机器人耳边的声波一路连到乒乓球的击球点" title="AI 听声辨球"> <img src="docs/history/slides.webp" width="49%" alt="把文稿做成 PPT，散开的文稿卷成一张带有可编辑形状的幻灯片" title="把文稿做成 PPT"><br>
+  <img src="docs/history/desk-break.webp" width="49%" alt="久坐后动一动，穿红鞋的人一步跨出电脑键盘" title="久坐后动一动"> <img src="docs/history/storage.webp" width="49%" alt="硬盘空间清理，黄色机械爪提起一团红色文件夹，绿色文件夹仍在原处" title="硬盘空间清理"><br>
+  <img src="docs/history/web-styles.webp" width="49%" alt="给网页换风格，荧光黄光标掀起灰白网页，翻出蓝色的另一面" title="给网页换风格"> <img src="docs/history/model-dock.webp" width="49%" alt="一个入口接入多个模型，三块彩色模块一起按进同一个插槽" title="一个入口接入多个模型"><br>
+  <img src="docs/history/shopping.webp" width="49%" alt="双十一选购，屏幕上亮起的小包裹被拉到怀里变成大纸箱" title="双十一选购"> <img src="docs/history/video-save.webp" width="49%" alt="把视频保存到本地，手把胶片从播放器拉进文件夹" title="把视频保存到本地">
+</p>
+
+### 保留实发头图，补画一张方卡
+
+以下两组和首屏一样，**左边是公众号实发头图，右边是后来用 Skill 补画的方卡**。
+
+**元宝搜索**　零散的网页穿过圆环，变成一张答案卡。方卡让纸张从左下方涌进来。
+
+<p align="center">
+  <img src="docs/history/search.webp" width="100%" alt="左图是一叠灰色网页从左向右穿过绿环，汇成一张图文卡。右图改为从左下方穿向右上方。">
+</p>
+
+**医保找药**　把绕路找药的麻烦画成一座迷宫。方卡换到手的后方，药店依然在路的尽头。
+
+<p align="center">
+  <img src="docs/history/pharmacy.webp" width="100%" alt="左图是红白胶囊冲开路网，远处的药店亮着灯。右图从手后方看胶囊开出通往右上角药店的路。">
+</p>
+
+[安装 Skill](#install) 后，上传手头的横图，把这段话发给助手就能试。
+
+```text
+请用 $maxiaobang-wechat-cover 保留这张头图，只补一张 900×900 转发卡。
+保留角色、配色和关键动作，重新安排远近和位置。请再给一张 120×120 小图检查效果。
+```
 
 <a id="install"></a>
 
-## 快速安装
+## 安装到 Codex
 
-下面以 Codex 为例。选择一种方式即可。
-
-### 方法一　把这段话发给 Codex
+复制下面两行发给 Codex，安装后就可以在对话里使用。
 
 ```text
-请用 $skill-installer 安装这个 GitHub 仓库里的 Skill
+请用 $skill-installer 安装下面这个 Skill，完成后检查能否找到 maxiaobang-wechat-cover。
 https://github.com/maxiaobang7/Maxiaobang-WeChat-Cover/tree/main/maxiaobang-wechat-cover
-安装后检查是否能找到 maxiaobang-wechat-cover，并告诉我怎么调用。
 ```
 
-### 方法二　下载后手动安装
+<details>
+<summary><strong>也可以下载 ZIP 手动安装</strong> · Windows / macOS / Linux</summary>
 
 1. [下载仓库 ZIP](https://github.com/maxiaobang7/Maxiaobang-WeChat-Cover/archive/refs/heads/main.zip) 并解压。
 2. 打开解压后的目录，找到里面的 `maxiaobang-wechat-cover` 文件夹。它里面应当直接放着 `SKILL.md`、`agents`、`assets`、`references` 和 `scripts`。
@@ -65,93 +84,230 @@ https://github.com/maxiaobang7/Maxiaobang-WeChat-Cover/tree/main/maxiaobang-wech
 
 打开新会话，输入 `$maxiaobang-wechat-cover` 试试。如果列表里没出现，重启 Codex，再检查是不是多套了一层解压目录。更多安装位置见 [Codex Skills 文档](https://developers.openai.com/codex/skills/)。
 
-<a id="try"></a>
+</details>
 
-## 复制一段，马上试试
+### 第一次试用
 
-### 1. 已经有文章了
-
-把下面的短稿直接拿来测试，或者替换成你自己的正文。
+下面这段可以直接发。最后两行换成你的正文、可读取的文章链接或附件也行。
 
 ```text
-请用 $maxiaobang-wechat-cover 读完下面的文章，选一个最值得画的细节，
-直接生成一张公众号横版头图和一张 1:1 转发卡。两张都不要字。
-请把成图、提示词和中文图片描述一起给我。
+请用 $maxiaobang-wechat-cover 根据下面的文章做公众号封面。
+选出最值得画的一个细节，直接生成横版头图和方形转发卡，两张都不要字。
 
-地铁里录下的一段对话，车厢里的轰隆声几乎盖住了说话声。
-把原录音和分离人声后的版本放在一起听，
-你可以特别留意，那声很轻的笑还在不在。
+地铁里录下的一段对话，车厢的轰隆声几乎盖住了说话声。
+把原录音和分离人声后的版本放在一起听，留意那声很轻的笑还在不在。
 ```
 
-比如这篇文章，可以把车厢的轰鸣想象成一整列地铁，让一把大钳子把它从录音里夹出来。留在话筒一端的波形，就代表想听清的人声。
+怎么把噪声从录音里拿走？[看看第 02 组，钳子夹起了一列地铁。](#case-02)
 
-<img src="maxiaobang-wechat-cover/assets/noise/wide.png" alt="黄钳把地铁从录音里夹起来，留下人声波形" width="300"> &nbsp; <img src="maxiaobang-wechat-cover/assets/noise/square.png" alt="方图里车头抬起，波形延伸到右下角的麦克风" width="120">
-
-### 2. 只有一句画面描述
-
-```text
-用 $maxiaobang-wechat-cover 做一组公众号封面。
-小朋友点了一下绘本的发声按钮，小恐龙探出头来找早餐。
-它拼命往上看，一枚煎蛋正趴在自己脑袋上。不要文字。
-```
-
-### 3. 文章和构图要求一起给
-
-```text
-用 $maxiaobang-wechat-cover 阅读我附上的文章，画横版头图和方卡。
-文章讲 PPT 里的独立对象可以单独移动。
-我想让鼠标拖起一枚红色火箭，原位留着同形的凹槽，旁边的行星保持不动。
-不要画成火箭发射，也不要出现软件名称。
-```
-
-### 4. 已经有满意的横图，只补方卡
-
-上传原图后发送下面这段。
-
-```text
-请用 $maxiaobang-wechat-cover 保留这张横图，只补一张 900×900 的方形转发卡。
-保持角色和配色，把动作双方放到对角线两端。请重新构图，别直接裁中间。
-给我一张 120×120 的小图，让我看看转发时还能不能看懂。
-```
-
-### 5. 想先看创意，暂时不出图
-
-```text
-请用 $maxiaobang-wechat-cover 读附件，先给我三个不同的封面创意。
-每个创意说清楚来自正文哪一句、第一眼能看到什么、方卡怎么安排。
-我选好之前先不生成图片。
-```
-
-只想要绘图指令时，也可以说「给横图和方卡各写一条能独立使用的提示词，先别画图」。
+> [!NOTE]
+> 出图需要 AI 助手支持图片生成。只有文字模型时，可以先让它写两条独立的绘图提示词。日常对话无需安装下方的导出工具。
 
 <a id="showcase"></a>
 
-## 效果展示
+## 12 组横图与方卡演示
 
-下面是实际生成的小图。横图和方卡讲同一件事，但相机的位置会变。试着只看右边一列，看看自己还能不能猜出发生了什么。
+下面是为演示 Skill 制作的 12 组新图。每组左边是 **900 × 383 头图**，右边是 **900 × 900 转发卡**，交付为两张独立 PNG。这里并排展示缩略图，方便比较。
 
-| 文章里的问题 | 横版头图 | 方形转发卡 |
-| --- | --- | --- |
-| **怎么备份作品？**<br>画框里的老虎把自画像副本送进保险箱。 | ![幼虎保留原画，存好副本](maxiaobang-wechat-cover/assets/backup/wide.png) | ![虎爪把画纸送进保险箱](maxiaobang-wechat-cover/assets/backup/square.png) |
-| **这颗心是什么意思？**<br>黑柴举起放大镜，研究一条只有爱心的消息。 | ![黑柴仔细研究爱心消息](maxiaobang-wechat-cover/assets/shiba/wide.png) | ![放大的眼睛盯住左下角的爱心](maxiaobang-wechat-cover/assets/shiba/square.png) |
-| **谁拿走了小恐龙的早餐？**<br>点一下绘本，答案藏在它的眼神里。 | ![小恐龙从书中探头找早餐](maxiaobang-wechat-cover/assets/dino/wide.png) | ![顶着煎蛋的小恐龙和点读按钮](maxiaobang-wechat-cover/assets/dino/square.png) |
-| **电视开机满屏推荐？**<br>常用应用露出来了，推荐层还在死死扒着屏幕。 | ![手指拎起橙色毛团](maxiaobang-wechat-cover/assets/tv/wide.png) | ![毛团的吸盘还黏在屏幕上](maxiaobang-wechat-cover/assets/tv/square.png) |
-| **让 AI 先问我**<br>人还没开口，话筒先从对话气泡里递了出来。 | ![聊天气泡反过来采访人](maxiaobang-wechat-cover/assets/interview/wide.png) | ![人物后仰看向话筒](maxiaobang-wechat-cover/assets/interview/square.png) |
-| **能只改一个 PPT 元素吗？**<br>火箭被拖走，旁边的行星留在原位。 | ![鼠标拖起一枚火箭](maxiaobang-wechat-cover/assets/slides/wide.png) | ![火箭和原来的空位同时入镜](maxiaobang-wechat-cover/assets/slides/square.png) |
+[01 电视桌面](#case-01) · [02 录音降噪](#case-02) · [03 听声辨球](#case-03) · [04 点读绘本](#case-04) · [05 菜谱](#case-05) · [06 视频](#case-06)<br>
+[07 反向采访](#case-07) · [08 PPT](#case-08) · [09 备份](#case-09) · [10 编曲](#case-10) · [11 聊天](#case-11) · [12 AI 对比](#case-12)
 
-这些场景用来展示创意和取景。机器人同桌答题没有对应的实测排名，钳子夹起列车也不代表某个工具能清除全部噪音。
+<a id="case-01"></a>
 
-## 它怎样从文章里挑画面？
+`01` **电视一开机，常用应用去哪了？**
 
-1. **找一句有用的细节。** 例如「AI 一次只问我一个问题」，就比「提升提问效率」更容易画。
-2. **把细节变成一个动作。** 话筒应该从谁手里递给谁？这一步决定读者能不能看出反向采访。
-3. **让表情接住动作。** 人刚想开口就被采访，眼神和后仰比多放几个图标更有用。
-4. **给方卡重新选镜头。** 横图可以从左到右展开，方卡可以把脸和话筒安排在对角线上。
-5. **缩小检查。** 看 300 像素宽的横图和 120 像素见方的转发卡。关键动作被裁掉，就只重画有问题的那一张。
+<p align="center">
+  <img src="docs/gallery/tv.webp" width="100%" alt="橙色毛团被从电视上揭起，应用露出来。转发卡拉近到手指和仍然黏着的吸盘。">
+</p>
 
-想了解具体规则，可以看 [Skill 主文件](maxiaobang-wechat-cover/SKILL.md)、[按描述创作](maxiaobang-wechat-cover/references/brief.md) 和 [构图案例](maxiaobang-wechat-cover/references/creative.md)。
+把满屏推荐画成一只毛团。都被拎起来了，吸盘还紧紧扒着屏幕。
 
-## 可选的本地导出工具
+<a id="case-02"></a>
+
+`02` **地铁里录的对话，怎么去掉轰隆声？**
+
+<p align="center">
+  <img src="docs/gallery/noise.webp" width="100%" alt="黄钳从波形里夹起列车，青色波形连到麦克风。方卡里车头和话筒分居斜对角。">
+</p>
+
+把噪音画成一整列地铁，钳子夹走它，留下连着话筒的人声。
+
+<a id="case-03"></a>
+
+`03` **只听一段录音，能猜出在打什么球吗？**
+
+<p align="center">
+  <img src="docs/gallery/audio.webp" width="100%" alt="耳机与红球拍之间的声波变成橙色乒乓球。方卡把机械耳和击球点放在左上和右下。">
+</p>
+
+沿着声波看过去，它在碰到球拍的那一刻变成了乒乓球。
+
+<a id="case-04"></a>
+
+`04` **点一下绘本，谁在找早餐？**
+
+<p align="center">
+  <img src="docs/gallery/dino.webp" width="100%" alt="手指按下绘本的点读键，小恐龙抬头找顶着的煎蛋。方卡保留向上看的眼睛和右下角的按钮。">
+</p>
+
+小恐龙快把书翻遍了。顺着它的眼神看，煎蛋就在头顶。
+
+<p align="right"><a href="#showcase">返回目录 ↑</a>　·　<a href="#install">安装 Skill</a></p>
+
+---
+
+<a id="case-05"></a>
+
+`05` **菜谱里的「少许」到底是多少？**
+
+<p align="center">
+  <img src="docs/gallery/cook.webp" width="100%" alt="厨师眯眼刮平一勺盐。方卡从勺子前方看过去，筷子和视线都落在盐粒上。">
+</p>
+
+厨师眯起一只眼，拿筷子贴着勺沿刮盐。那股认真劲儿就是笑点。
+
+<a id="case-06"></a>
+
+`06` **给自己的视频留一份本地备份**
+
+<p align="center">
+  <img src="docs/gallery/video.webp" width="100%" alt="横图中冲浪者从左侧屏幕冲向右侧文件夹。方卡让冲浪者迎面滑向近处的文件夹。">
+</p>
+
+冲浪者滑出显示器，脚下的海浪卷成胶片，正好滑进文件夹。
+
+<a id="case-07"></a>
+
+`07` **反向采访，换 AI 来提问**
+
+<p align="center">
+  <img src="docs/gallery/interview.webp" width="100%" alt="橙帽男子被对话气泡里弹出的红话筒吓了一跳。方卡由右下向左上递出话筒。">
+</p>
+
+同样是开头那篇「土豆姐」。这次用弹簧把话筒送到嘴边，人还没想好怎么答，身体已经往后仰了。
+
+<a id="case-08"></a>
+
+`08` **一页 PPT，能只改一个元素吗？**
+
+<p align="center">
+  <img src="docs/gallery/slides.webp" width="100%" alt="带选框的红色火箭被光标拖起，行星留在原位。方卡保留火箭、光标和原处的空位。">
+</p>
+
+光标挪走了火箭，原来的位置留着凹槽，旁边的行星纹丝不动。
+
+<p align="right"><a href="#showcase">返回目录 ↑</a>　·　<a href="#install">安装 Skill</a></p>
+
+---
+
+<a id="case-09"></a>
+
+`09` **卸载软件前，先把作品备份好**
+
+<p align="center">
+  <img src="docs/gallery/backup.webp" width="100%" alt="画框里的小虎把自画像副本推入保险箱。方卡把虎脸、爪子和小画像拉到近处。">
+</p>
+
+画框里留着原作，保险箱里多了一份副本。看那顶蓝帽子，再看吐出来的小舌头，两张虎脸对上了。
+
+<a id="case-10"></a>
+
+`10` **音序表里的格子怎么变成鼓点？**
+
+<p align="center">
+  <img src="docs/gallery/music.webp" width="100%" alt="黄色音频块从音序表移到军鼓，接触处泛起震纹。方卡从上往下看见空格和敲击点。">
+</p>
+
+光标拖出一格，往鼓面上一敲。左边的空位和右边的震纹连起了这一下。
+
+<a id="case-11"></a>
+
+`11` **对方只回了一颗心，什么意思？**
+
+<p align="center">
+  <img src="docs/gallery/shiba.webp" width="100%" alt="黑柴隔着放大镜研究一颗红心。方卡里，镜片放大的眼睛看向左下方的消息。">
+</p>
+
+消息只有一个表情，狗头军师却连放大镜都用上了。
+
+<a id="case-12"></a>
+
+`12` **同一份资料，两个 AI 谁答得更好？**
+
+<p align="center">
+  <img src="docs/gallery/duel.webp" width="100%" alt="橙色机器人埋头写，青蓝机器人偷瞄。方卡把写字的同桌移到左下，偷看的眼睛留在右上。">
+</p>
+
+黄铅笔写得飞快，红铅笔还悬着。换成方卡，视线从右上角一路落到同桌的笔尖。
+
+<a id="try"></a>
+
+## 更多可以直接复制的指令
+
+**只说一句想画什么**
+
+```text
+用 $maxiaobang-wechat-cover 做一组公众号封面。小朋友按下绘本里的喇叭键，
+一只小恐龙探出头找早餐。它使劲往上看，一枚煎蛋正趴在它脑袋上。
+```
+
+**文章和构图要求一起给**
+
+```text
+用 $maxiaobang-wechat-cover 读我附上的 PPT 教程，做一组头图和方卡。
+画鼠标拖起一枚红色火箭，原位留下同形的凹槽，旁边的行星保持不动。
+画面要让人看懂只移动了一个元素，别画成火箭发射。
+```
+
+**还没想好，先看三个创意**
+
+```text
+请用 $maxiaobang-wechat-cover 读附件，给我三个不同的封面创意。
+每个创意说清楚来自正文哪一句、第一眼能看到什么、方卡怎么安排。
+我选好之前先别画图。
+```
+
+**已经有图，只改一处**
+
+```text
+用 $maxiaobang-wechat-cover 只改方卡。保留主角、配色和动作，
+把镜头拉近，让眼睛和笔尖都留在画面内。横图保持原样。
+```
+
+<a id="faq"></a>
+
+## 常见问题
+
+<details>
+<summary><strong>只有一句话、一个标题，或微信文章打不开，也能用吗？</strong></summary>
+
+可以。给一个标题并说「按标题自由设计」，或者直接描述画面。希望紧扣原文时，粘贴正文或上传文稿即可。长文可以先给标题、关键段落和结论。
+
+</details>
+
+<details>
+<summary><strong>每次都必须用示例里的画风吗？能加文字吗？</strong></summary>
+
+默认无字，不固定画风。你可以指定水彩、平面插画、写实摄影等风格，上传参考图，或者明确要求只画一张。需要文字时，说明文案、位置和留白方向，生成后记得逐字核对。
+
+</details>
+
+<details>
+<summary><strong>怎样判断一张方卡有没有画好？</strong></summary>
+
+把它缩到 120 × 120，看看谁在做什么、动作落在哪里。比如第 12 组，右上角那双眼睛要看向左下角的笔尖。只看见两个机器人，就还少了「偷瞄」的意思。
+
+</details>
+
+<details>
+<summary><strong>需要 API Key 吗？可以只拿提示词吗？</strong></summary>
+
+本地导出脚本不需要密钥。绘图模型、费用和可用次数取决于你使用的 AI 助手。只需要提示词时，直接告诉它「横图和方卡各给一条能独立使用的提示词，先不要出图」。
+
+</details>
+
+<details>
+<summary><strong>如何导出原图、成图、提示词和预览？</strong></summary>
 
 日常对话创作可以直接用上面的指令。需要批量整理成图、保留提示词和检查尺寸时，仓库附带两个本地脚本，使用 Node.js 18.3 或更高版本和 FFmpeg，无需安装 npm 包。
 
@@ -168,34 +324,19 @@ node maxiaobang-wechat-cover/scripts/export-pair.mjs --wide wide.png --square sq
 
 脚本处理已有图片，不调用绘图模型。导出后可以在 `wide/` 和 `square/` 里分别找到成图、预览、提示词和记录。`pair.json` 保存两张图的关联信息。更多参数和目录示例见 [导出说明](maxiaobang-wechat-cover/references/export.md)。
 
-<a id="faq"></a>
+</details>
 
-## 常见问题
+<details>
+<summary><strong>使用自己的稿件和参考图要注意什么？</strong></summary>
 
-**微信文章链接打不开怎么办？**
+上传前请移除个人信息、客户资料和密钥，只使用有权处理的素材。在线助手如何处理上传内容取决于你使用的服务。分享导出记录前，记得检查其中的文件名和提示词。
 
-直接粘贴正文或上传文稿。长文可以先给标题、核心段落和结论。只有标题时，告诉助手「按标题自由设计」即可。
+</details>
 
-**可以自己指定风格、加文字吗？**
+## 项目资料与许可
 
-可以。说清你想保留的文字、画面位置、颜色或参考图。默认两张图都无字。加了字之后，发布前请逐字核对。
+[Skill 主文件](maxiaobang-wechat-cover/SKILL.md) · [按描述创作](maxiaobang-wechat-cover/references/brief.md) · [构图方法](maxiaobang-wechat-cover/references/creative.md) · [导出说明](maxiaobang-wechat-cover/references/export.md) · [提交反馈](https://github.com/maxiaobang7/Maxiaobang-WeChat-Cover/issues)
 
-**生成结果太普通，怎么让它重做？**
+Skill 指令、脚本和文档采用 [MIT 许可证](LICENSE)。历史封面和演示图以缩略图展示，供对照构图。画面中的夸张情节仅用于表达选题。仓库不含高清原图、完整案例提示词库和离线图库。
 
-试试说「保留第一个方案里的主角，换一个动作。让读者看得出它为什么着急。只改方卡，横图不动」。如果选题本身不对，可以要求回到原稿，另找一个具体情节。
-
-**需要 API Key 吗？**
-
-本仓库的本地导出脚本不需要密钥。生成图片所用的模型、账户、费用和额度取决于你正在使用的 AI 助手。仓库没有附带账号、密钥或生图额度。
-
-**上传文章和参考图前，需要注意什么？**
-
-请先去掉个人信息、未公开的客户资料和密钥，只使用有权处理的素材。交给在线助手的内容如何处理，取决于你使用的服务。导出记录可能含文件名和提示词，对外分享前请先检查。
-
-## 反馈与许可
-
-欢迎在 [Issues](https://github.com/maxiaobang7/Maxiaobang-WeChat-Cover/issues) 分享建议。附上去除隐私后的文章片段、希望画出的动作和实际缩略图，会更容易定位问题。
-
-Skill 指令、脚本和文档采用 [MIT 许可证](LICENSE)。仓库中的 AI 生成示例缩略图用于说明构图效果。本仓库不包含高清案例原图、完整案例提示词库或离线图库。
-
-由 [马小帮](https://github.com/maxiaobang7) 维护。
+<p align="center">由 <a href="https://github.com/maxiaobang7">马小帮</a> 维护　·　<a href="#top">回到顶部 ↑</a></p>
