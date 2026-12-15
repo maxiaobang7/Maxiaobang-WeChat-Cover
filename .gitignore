@@ -1,0 +1,16 @@
+# Local exports and private working files
+/covers/
+/output/
+/private/
+/dist/
+**/original.png
+**/record.json
+**/pair.json
+**/prompt.txt
+*.zip
+.env
+.env.*
+.DS_Store
+Thumbs.db
+node_modules/
+__pycache__/
