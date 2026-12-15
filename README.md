@@ -12,23 +12,168 @@
 
 **贴一篇文章，或用一句话描述画面。**<br>一次生成公众号头图和 1:1 转发卡。
 
-[实发封面](#published) · [12 组演示](#showcase) · [安装](#install) · [用法](#try) · [答疑](#faq)
+[12 组演示](#showcase) · [实发封面](#published) · [安装](#install) · [用法](#try) · [答疑](#faq)
 
 </div>
 
-**Maxiaobang WeChat Cover** 是我根据「马小帮」公众号的封面创作经验整理的 AI Skill。它会从文章里挑一个适合画出来的细节，再为横图和方卡分别构图。
+<a id="showcase"></a>
 
-比如上面这篇[「土豆姐」AI 提示词](https://mp.weixin.qq.com/s/2p142gCf0t7R5kLyBOkiEg)，正文有 8 段提示词，封面只用了第一段里的一句话。
+## 12 组横图与方卡演示
 
-> 先别急着给攻略，像采访一样问我三个最影响安排的问题。
+左边是 **900 × 383 头图**，右边是 **900 × 900 转发卡**。两张图分别构图，独立导出为 PNG。
 
-平时是人问 AI，这回轮到 AI 把话筒递过来了。横图里，女孩在左，气泡在右。如果只裁中间，剩下的主角就成了话筒。**方卡换了个镜头**，气泡从右上角探出来，女孩抬头，两张脸和那支话筒都在。
+<details>
+<summary>按题材跳转到任意一组</summary>
+
+[01 电视](#case-01) · [02 降噪](#case-02) · [03 听球](#case-03) · [04 绘本](#case-04)<br>
+[05 菜谱](#case-05) · [06 视频](#case-06) · [07 采访](#case-07) · [08 PPT](#case-08)<br>
+[09 备份](#case-09) · [10 编曲](#case-10) · [11 聊天](#case-11) · [12 对比](#case-12)
+
+</details>
+
+<a id="case-01"></a>
+
+`01` **电视一开机，常用应用去哪了？**
+
+<p align="center">
+  <img src="docs/gallery/tv.webp" width="100%" alt="橙色毛团被从电视上揭起，应用露出来。转发卡拉近到手指和仍然黏着的吸盘。">
+</p>
+
+把满屏推荐画成一只毛团。都被拎起来了，吸盘还紧紧扒着屏幕。
+
+<a id="case-02"></a>
+
+`02` **地铁里录的对话，怎么去掉轰隆声？**
+
+<p align="center">
+  <img src="docs/gallery/noise.webp" width="100%" alt="黄钳从波形里夹起列车，青色波形连到麦克风。方卡里车头和话筒分居斜对角。">
+</p>
+
+把噪音画成一整列地铁，钳子夹走它，留下连着话筒的人声。
+
+<a id="case-03"></a>
+
+`03` **只听一段录音，能猜出在打什么球吗？**
+
+<p align="center">
+  <img src="docs/gallery/audio.webp" width="100%" alt="耳机与红球拍之间的声波变成橙色乒乓球。方卡把机械耳和击球点放在左上和右下。">
+</p>
+
+沿着声波看过去，它在碰到球拍的那一刻变成了乒乓球。
+
+<a id="case-04"></a>
+
+`04` **点一下绘本，谁在找早餐？**
+
+<p align="center">
+  <img src="docs/gallery/dino.webp" width="100%" alt="手指按下绘本的点读键，小恐龙抬头找顶着的煎蛋。方卡保留向上看的眼睛和右下角的按钮。">
+</p>
+
+小恐龙快把书翻遍了。顺着它的眼神看，煎蛋就在头顶。
+
+<p align="right"><a href="#showcase">返回目录 ↑</a>　·　<a href="#install">安装 Skill</a></p>
+
+---
+
+<a id="case-05"></a>
+
+`05` **菜谱里的「少许」到底是多少？**
+
+<p align="center">
+  <img src="docs/gallery/cook.webp" width="100%" alt="厨师眯眼刮平一勺盐。方卡从勺子前方看过去，筷子和视线都落在盐粒上。">
+</p>
+
+厨师眯起一只眼，拿筷子贴着勺沿刮盐。那股认真劲儿就是笑点。
+
+<a id="case-06"></a>
+
+`06` **给自己的视频留一份本地备份**
+
+<p align="center">
+  <img src="docs/gallery/video.webp" width="100%" alt="横图中冲浪者从左侧屏幕冲向右侧文件夹。方卡让冲浪者迎面滑向近处的文件夹。">
+</p>
+
+冲浪者滑出显示器，脚下的海浪卷成胶片，正好滑进文件夹。
+
+<a id="case-07"></a>
+
+`07` **反向采访，换 AI 来提问**
+
+<p align="center">
+  <img src="docs/gallery/interview.webp" width="100%" alt="橙帽男子被对话气泡里弹出的红话筒吓了一跳。方卡由右下向左上递出话筒。">
+</p>
+
+和首页横幅取材于同一篇「土豆姐」文章。这次用弹簧把话筒送到嘴边，人还没想好怎么答，身体已经往后仰了。
+
+<a id="case-08"></a>
+
+`08` **一页 PPT，能只改一个元素吗？**
+
+<p align="center">
+  <img src="docs/gallery/slides.webp" width="100%" alt="带选框的红色火箭被光标拖起，行星留在原位。方卡保留火箭、光标和原处的空位。">
+</p>
+
+光标挪走了火箭，原来的位置留着凹槽，旁边的行星纹丝不动。
+
+<p align="right"><a href="#showcase">返回目录 ↑</a>　·　<a href="#install">安装 Skill</a></p>
+
+---
+
+<a id="case-09"></a>
+
+`09` **卸载软件前，先把作品备份好**
+
+<p align="center">
+  <img src="docs/gallery/backup.webp" width="100%" alt="画框里的小虎把自画像副本推入保险箱。方卡把虎脸、爪子和小画像拉到近处。">
+</p>
+
+画框里留着原作，保险箱里多了一份副本。看那顶蓝帽子，再看吐出来的小舌头，两张虎脸对上了。
+
+<a id="case-10"></a>
+
+`10` **音序表里的格子怎么变成鼓点？**
+
+<p align="center">
+  <img src="docs/gallery/music.webp" width="100%" alt="黄色音频块从音序表移到军鼓，接触处泛起震纹。方卡从上往下看见空格和敲击点。">
+</p>
+
+光标拖出一格，往鼓面上一敲。左边的空位和右边的震纹连起了这一下。
+
+<a id="case-11"></a>
+
+`11` **对方只回了一颗心，什么意思？**
+
+<p align="center">
+  <img src="docs/gallery/shiba.webp" width="100%" alt="黑柴隔着放大镜研究一颗红心。方卡里，镜片放大的眼睛看向左下方的消息。">
+</p>
+
+消息只有一个表情，狗头军师却连放大镜都用上了。
+
+<a id="case-12"></a>
+
+`12` **同一份资料，两个 AI 谁答得更好？**
+
+<p align="center">
+  <img src="docs/gallery/duel.webp" width="100%" alt="橙色机器人埋头写，青蓝机器人偷瞄。方卡把写字的同桌移到左下，偷看的眼睛留在右上。">
+</p>
+
+黄铅笔写得飞快，红铅笔还悬着。换成方卡，视线从右上角一路落到同桌的笔尖。
+
+<p align="right"><a href="#showcase">返回目录 ↑</a>　·　<a href="#install">安装 Skill</a></p>
 
 <a id="published"></a>
 
 ## 马小帮公众号 · 13 张实发封面
 
-这些是我在公众号用过的头图，也是这套 Skill 的灵感来源。比如写图片压缩，我让一把夹子挤出了鹦鹉照片里的像素。写电脑追剧，就让看得入迷的白猫从屏幕里探出头。
+**Maxiaobang WeChat Cover** 是我根据「马小帮」公众号的封面创作经验整理的 AI Skill。它会从文章里挑一个适合画出来的细节，再为横图和方卡分别构图。
+
+比如首页横幅里的[「土豆姐」AI 提示词](https://mp.weixin.qq.com/s/2p142gCf0t7R5kLyBOkiEg)，正文有 8 段提示词，封面只用了第一段里的一句话。
+
+> 先别急着给攻略，像采访一样问我三个最影响安排的问题。
+
+平时是人问 AI，这回轮到 AI 把话筒递过来了。横图里，女孩在左，气泡在右。如果只裁中间，剩下的主角就成了话筒。**方卡换了个镜头**，气泡从右上角探出来，女孩抬头，两张脸和那支话筒都在。
+
+写图片压缩时，我让一把夹子挤出了鹦鹉照片里的像素。写电脑追剧，就让看得入迷的白猫从屏幕里探出头。
 
 <p align="center">
   <img src="docs/history/squoosh.webp" width="49%" alt="Squoosh 图片压缩，巨夹压紧鹦鹉照片，彩色像素从左边挤出来" title="Squoosh 图片压缩"> <img src="docs/history/drama-cat.webp" width="49%" alt="在电脑上看短剧，白猫趴在显示器边缘，背后还播着古装剧" title="在电脑上看短剧"><br>
@@ -105,144 +250,6 @@ https://github.com/maxiaobang7/Maxiaobang-WeChat-Cover/tree/main/maxiaobang-wech
 
 > [!NOTE]
 > 出图需要 AI 助手支持图片生成。只有文字模型时，可以先让它写两条独立的绘图提示词。日常对话无需安装下方的导出工具。
-
-<a id="showcase"></a>
-
-## 12 组横图与方卡演示
-
-下面是为演示 Skill 制作的 12 组新图。每组左边是 **900 × 383 头图**，右边是 **900 × 900 转发卡**，交付为两张独立 PNG。这里并排展示缩略图，方便比较。
-
-[01 电视](#case-01) · [02 降噪](#case-02) · [03 听球](#case-03) · [04 绘本](#case-04)<br>
-[05 菜谱](#case-05) · [06 视频](#case-06) · [07 采访](#case-07) · [08 PPT](#case-08)<br>
-[09 备份](#case-09) · [10 编曲](#case-10) · [11 聊天](#case-11) · [12 对比](#case-12)
-
-<a id="case-01"></a>
-
-`01` **电视一开机，常用应用去哪了？**
-
-<p align="center">
-  <img src="docs/gallery/tv.webp" width="100%" alt="橙色毛团被从电视上揭起，应用露出来。转发卡拉近到手指和仍然黏着的吸盘。">
-</p>
-
-把满屏推荐画成一只毛团。都被拎起来了，吸盘还紧紧扒着屏幕。
-
-<a id="case-02"></a>
-
-`02` **地铁里录的对话，怎么去掉轰隆声？**
-
-<p align="center">
-  <img src="docs/gallery/noise.webp" width="100%" alt="黄钳从波形里夹起列车，青色波形连到麦克风。方卡里车头和话筒分居斜对角。">
-</p>
-
-把噪音画成一整列地铁，钳子夹走它，留下连着话筒的人声。
-
-<a id="case-03"></a>
-
-`03` **只听一段录音，能猜出在打什么球吗？**
-
-<p align="center">
-  <img src="docs/gallery/audio.webp" width="100%" alt="耳机与红球拍之间的声波变成橙色乒乓球。方卡把机械耳和击球点放在左上和右下。">
-</p>
-
-沿着声波看过去，它在碰到球拍的那一刻变成了乒乓球。
-
-<a id="case-04"></a>
-
-`04` **点一下绘本，谁在找早餐？**
-
-<p align="center">
-  <img src="docs/gallery/dino.webp" width="100%" alt="手指按下绘本的点读键，小恐龙抬头找顶着的煎蛋。方卡保留向上看的眼睛和右下角的按钮。">
-</p>
-
-小恐龙快把书翻遍了。顺着它的眼神看，煎蛋就在头顶。
-
-<p align="right"><a href="#showcase">返回目录 ↑</a>　·　<a href="#install">安装 Skill</a></p>
-
----
-
-<a id="case-05"></a>
-
-`05` **菜谱里的「少许」到底是多少？**
-
-<p align="center">
-  <img src="docs/gallery/cook.webp" width="100%" alt="厨师眯眼刮平一勺盐。方卡从勺子前方看过去，筷子和视线都落在盐粒上。">
-</p>
-
-厨师眯起一只眼，拿筷子贴着勺沿刮盐。那股认真劲儿就是笑点。
-
-<a id="case-06"></a>
-
-`06` **给自己的视频留一份本地备份**
-
-<p align="center">
-  <img src="docs/gallery/video.webp" width="100%" alt="横图中冲浪者从左侧屏幕冲向右侧文件夹。方卡让冲浪者迎面滑向近处的文件夹。">
-</p>
-
-冲浪者滑出显示器，脚下的海浪卷成胶片，正好滑进文件夹。
-
-<a id="case-07"></a>
-
-`07` **反向采访，换 AI 来提问**
-
-<p align="center">
-  <img src="docs/gallery/interview.webp" width="100%" alt="橙帽男子被对话气泡里弹出的红话筒吓了一跳。方卡由右下向左上递出话筒。">
-</p>
-
-同样是开头那篇「土豆姐」。这次用弹簧把话筒送到嘴边，人还没想好怎么答，身体已经往后仰了。
-
-<a id="case-08"></a>
-
-`08` **一页 PPT，能只改一个元素吗？**
-
-<p align="center">
-  <img src="docs/gallery/slides.webp" width="100%" alt="带选框的红色火箭被光标拖起，行星留在原位。方卡保留火箭、光标和原处的空位。">
-</p>
-
-光标挪走了火箭，原来的位置留着凹槽，旁边的行星纹丝不动。
-
-<p align="right"><a href="#showcase">返回目录 ↑</a>　·　<a href="#install">安装 Skill</a></p>
-
----
-
-<a id="case-09"></a>
-
-`09` **卸载软件前，先把作品备份好**
-
-<p align="center">
-  <img src="docs/gallery/backup.webp" width="100%" alt="画框里的小虎把自画像副本推入保险箱。方卡把虎脸、爪子和小画像拉到近处。">
-</p>
-
-画框里留着原作，保险箱里多了一份副本。看那顶蓝帽子，再看吐出来的小舌头，两张虎脸对上了。
-
-<a id="case-10"></a>
-
-`10` **音序表里的格子怎么变成鼓点？**
-
-<p align="center">
-  <img src="docs/gallery/music.webp" width="100%" alt="黄色音频块从音序表移到军鼓，接触处泛起震纹。方卡从上往下看见空格和敲击点。">
-</p>
-
-光标拖出一格，往鼓面上一敲。左边的空位和右边的震纹连起了这一下。
-
-<a id="case-11"></a>
-
-`11` **对方只回了一颗心，什么意思？**
-
-<p align="center">
-  <img src="docs/gallery/shiba.webp" width="100%" alt="黑柴隔着放大镜研究一颗红心。方卡里，镜片放大的眼睛看向左下方的消息。">
-</p>
-
-消息只有一个表情，狗头军师却连放大镜都用上了。
-
-<a id="case-12"></a>
-
-`12` **同一份资料，两个 AI 谁答得更好？**
-
-<p align="center">
-  <img src="docs/gallery/duel.webp" width="100%" alt="橙色机器人埋头写，青蓝机器人偷瞄。方卡把写字的同桌移到左下，偷看的眼睛留在右上。">
-</p>
-
-黄铅笔写得飞快，红铅笔还悬着。换成方卡，视线从右上角一路落到同桌的笔尖。
 
 <a id="try"></a>
 
