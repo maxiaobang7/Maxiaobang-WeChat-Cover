@@ -2,14 +2,17 @@
 <a id="maxiaobang-wechat-cover"></a>
 
 <p align="center">
-  <img src="docs/header.webp" width="100%" alt="马小帮公众号封面 Skill · Maxiaobang WeChat Cover。左边是土豆姐文章的原刊头图，右边是用 Skill 另画的方形转发卡。">
+  <picture>
+    <source media="(max-width: 600px)" srcset="docs/header-mobile.webp">
+    <img src="docs/header.webp" width="100%" alt="马小帮公众号封面 Skill · Maxiaobang WeChat Cover。左边是土豆姐文章的原刊头图，右边是用 Skill 另画的方形转发卡。">
+  </picture>
 </p>
 
 <div align="center">
 
-**贴一篇文章，或用一句话描述画面。一次生成公众号头图和 1:1 转发卡。**
+**贴一篇文章，或用一句话描述画面。**<br>一次生成公众号头图和 1:1 转发卡。
 
-[实发封面](#published)　·　[12 组演示](#showcase)　·　[安装到 Codex](#install)　·　[复制指令](#try)　·　[常见问题](#faq)
+[实发封面](#published) · [12 组演示](#showcase) · [安装](#install) · [用法](#try) · [答疑](#faq)
 
 </div>
 
@@ -98,7 +101,7 @@ https://github.com/maxiaobang7/Maxiaobang-WeChat-Cover/tree/main/maxiaobang-wech
 把原录音和分离人声后的版本放在一起听，留意那声很轻的笑还在不在。
 ```
 
-怎么把噪声从录音里拿走？[看看第 02 组，钳子夹起了一列地铁。](#case-02)
+[看看第 02 组](#case-02)，一把钳子就把地铁从录音里夹走了。
 
 > [!NOTE]
 > 出图需要 AI 助手支持图片生成。只有文字模型时，可以先让它写两条独立的绘图提示词。日常对话无需安装下方的导出工具。
@@ -109,8 +112,9 @@ https://github.com/maxiaobang7/Maxiaobang-WeChat-Cover/tree/main/maxiaobang-wech
 
 下面是为演示 Skill 制作的 12 组新图。每组左边是 **900 × 383 头图**，右边是 **900 × 900 转发卡**，交付为两张独立 PNG。这里并排展示缩略图，方便比较。
 
-[01 电视桌面](#case-01) · [02 录音降噪](#case-02) · [03 听声辨球](#case-03) · [04 点读绘本](#case-04) · [05 菜谱](#case-05) · [06 视频](#case-06)<br>
-[07 反向采访](#case-07) · [08 PPT](#case-08) · [09 备份](#case-09) · [10 编曲](#case-10) · [11 聊天](#case-11) · [12 AI 对比](#case-12)
+[01 电视](#case-01) · [02 降噪](#case-02) · [03 听球](#case-03) · [04 绘本](#case-04)<br>
+[05 菜谱](#case-05) · [06 视频](#case-06) · [07 采访](#case-07) · [08 PPT](#case-08)<br>
+[09 备份](#case-09) · [10 编曲](#case-10) · [11 聊天](#case-11) · [12 对比](#case-12)
 
 <a id="case-01"></a>
 
@@ -309,7 +313,7 @@ https://github.com/maxiaobang7/Maxiaobang-WeChat-Cover/tree/main/maxiaobang-wech
 <details>
 <summary><strong>如何导出原图、成图、提示词和预览？</strong></summary>
 
-日常对话创作可以直接用上面的指令。需要批量整理成图、保留提示词和检查尺寸时，仓库附带两个本地脚本，使用 Node.js 18.3 或更高版本和 FFmpeg，无需安装 npm 包。
+用这两个脚本可以整理成图、保留提示词和检查尺寸。运行时需要 Node.js 18.3 或更高版本和 FFmpeg，无需安装 npm 包。
 
 | 工具 | 用途 |
 | --- | --- |
