@@ -7,11 +7,13 @@ import {parseArgs} from 'node:util'
 import {spawnSync} from 'node:child_process'
 import {createHash} from 'node:crypto'
 
+import {makeUpload} from './export-upload.mjs'
+
 const single = fileURLToPath(new URL('./export-cover.mjs',import.meta.url))
 const flags = ['wide','square','wide-prompt','square-prompt','wide-alt','square-alt','focus','out']
 const types = Object.fromEntries([...flags,'article','brief','date','note'].map(key=>[key,{type:'string'}]))
 const format = {wide:[900,383],square:[900,900]}
-const banner = 'node export-pair.mjs --wide wide.png --square square.png --wide-prompt wide.txt --square-prompt square.txt --wide-alt "横图描述" --square-alt "转发卡描述" --article "文章标题" --focus "画面的关键动作" --out covers/topic-v1 [--date YYYY-MM-DD] [--note "可公开来源"]\n直接按描述设计时，将 --article "文章标题" 换成 --brief "用户希望看到的画面"。两项只选一项。'
+const banner = 'node export-pair.mjs --wide wide.png --square square.png --wide-prompt wide.txt --square-prompt square.txt --wide-alt "横图描述" --square-alt "转发卡描述" --article "文章标题" --focus "画面的关键动作" --out covers/topic-v1 [--no-upload] [--date YYYY-MM-DD] [--note "可公开来源"]\n直接按描述设计时，将 --article "文章标题" 换成 --brief "用户希望看到的画面"。两项只选一项。默认另存微信上传图，只要两张独立 PNG 时加 --no-upload。'
 const check = (ok,reason)=>{if(!ok) throw new Error(reason)}
 const hash = data=>createHash('sha256').update(data).digest('hex')
 const json = data=>JSON.stringify(data,null,2)+'\n'
@@ -85,7 +87,7 @@ function render(a,key,sum,staging){
   return item
 }
 function main(){
-  const {values:a}=parseArgs({options:{...types,help:{type:'boolean'}}})
+  const {values:a}=parseArgs({options:{...types,'no-upload':{type:'boolean'},help:{type:'boolean'}}})
   if(a.help) return console.log(banner)
   for(const k of flags) check(a[k]?.trim(),'缺少 --'+k+'，用 --help 查看示例')
   check((a.article !== undefined) !== (a.brief !== undefined),'请在 --article 文章标题与 --brief 画面描述中选择一项')
@@ -112,6 +114,10 @@ function main(){
     const report={
       generated:a.date,mode,[mode]:a[mode],focus:a.focus,note:a.note,
       wide:render(a,'wide',wide,stage),square:render(a,'square',square,stage)
+    }
+    if(!a['no-upload']){
+      const file='wechat-upload-2680x800.jpg'
+      report.upload={file,...makeUpload(join(stage,report.wide.source),join(stage,report.square.source),join(stage,file))}
     }
     writeFileSync(join(stage,'pair.json'),json(report),{flag:'wx'})
     fresh()

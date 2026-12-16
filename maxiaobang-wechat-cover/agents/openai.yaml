@@ -1,4 +1,4 @@
 interface:
   display_name: "马小帮公众号封面skill"
-  short_description: "输入文章或一句画面描述，生成公众号横版头图和方形转发卡"
-  default_prompt: "请用 $maxiaobang-wechat-cover 根据我给的文章或画面描述，绘制公众号头图和方形转发卡。"
+  short_description: "文章生成公众号头图、方卡和一张可分别裁剪的微信上传图"
+  default_prompt: "请用 $maxiaobang-wechat-cover 根据我给的文章或画面描述，分别绘制公众号头图和方形转发卡，另附一张可直接上传微信裁剪的拼接图。"

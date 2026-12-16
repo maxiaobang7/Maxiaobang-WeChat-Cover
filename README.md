@@ -10,9 +10,9 @@
 
 <div align="center">
 
-**贴一篇文章，或用一句话描述画面。**<br>一次生成公众号头图和 1:1 转发卡。
+**贴一篇文章，或用一句话描述画面。**<br>横图和方卡各画一张，微信后台只上传一张。
 
-[实发封面](#published) · [12 组演示](#showcase) · [安装](#install) · [用法](#try) · [答疑](#faq)
+[实发封面](#published) · [12 组演示](#showcase) · [微信怎么裁](#upload) · [安装](#install) · [用法](#try) · [答疑](#faq)
 
 </div>
 
@@ -61,6 +61,20 @@
 保留角色、配色和关键动作，重新安排远近和位置。请再给一张 120×120 小图检查效果。
 ```
 
+<a id="upload"></a>
+
+## 微信后台只传一张，怎么保留两种构图？
+
+**v2.5.0 新增微信上传图。** 让助手根据文章做封面，照常拿到横图和方卡。打开微信的「编辑封面」，只上传第三个文件 **wechat-upload-2680x800.jpg**。这张图由脚本在本地拼好，左边是横图，右边是方卡。
+
+<p align="center"><img src="docs/wechat-crop.webp" width="100%" alt="选择 1:1 拖到最右，选择 2.35:1 拖到最左，两个框都保持满高。"></p>
+
+1. 点 **1:1（公众号列表和转发卡片）**，把方框拖到最右。
+2. 点 **2.35:1（看一看）**，把横框拖到最左。
+3. 两个框都贴住图片的上下边缘。检查右侧两处预览，别把隔壁的画面裁进来。
+
+已经有两张图？把它们一起发给装好新版 Skill 的助手，说「**保留原图，帮我拼一张微信上传图。**」无需重新生图。旧版用户可以让助手从本仓库更新 Skill，重开对话后使用。
+
 <a id="install"></a>
 
 ## 安装到 Codex
@@ -104,13 +118,13 @@ https://github.com/maxiaobang7/Maxiaobang-WeChat-Cover/tree/main/maxiaobang-wech
 [看看第 02 组](#case-02)，一把钳子就把地铁从录音里夹走了。
 
 > [!NOTE]
-> 出图需要 AI 助手支持图片生成。只有文字模型时，可以先让它写两条独立的绘图提示词。日常对话无需安装下方的导出工具。
+> 出图需要 AI 助手支持图片生成。只有文字模型时，可以先让它写两条独立的绘图提示词。自动拼接需助手能执行本地图片处理，配套脚本使用 Node.js 18.3+ 和 FFmpeg。
 
 <a id="showcase"></a>
 
 ## 12 组横图与方卡演示
 
-下面是为演示 Skill 制作的 12 组新图。每组左边是 **900 × 383 头图**，右边是 **900 × 900 转发卡**，交付为两张独立 PNG。这里并排展示缩略图，方便比较。
+下面是为演示 Skill 制作的 12 组新图。每组左边是 **900 × 383 头图**，右边是 **900 × 900 转发卡**，保留两张独立 PNG，另附一张无缝拼接的上传 JPG。这里并排展示缩略图，方便比较。
 
 [01 电视](#case-01) · [02 降噪](#case-02) · [03 听球](#case-03) · [04 绘本](#case-04)<br>
 [05 菜谱](#case-05) · [06 视频](#case-06) · [07 采访](#case-07) · [08 PPT](#case-08)<br>
@@ -313,11 +327,12 @@ https://github.com/maxiaobang7/Maxiaobang-WeChat-Cover/tree/main/maxiaobang-wech
 <details>
 <summary><strong>如何导出原图、成图、提示词和预览？</strong></summary>
 
-用这两个脚本可以整理成图、保留提示词和检查尺寸。运行时需要 Node.js 18.3 或更高版本和 FFmpeg，无需安装 npm 包。
+用下面的脚本可以整理成图、保留提示词和检查尺寸。运行时需要 Node.js 18.3 或更高版本和 FFmpeg，无需安装 npm 包。
 
 | 工具 | 用途 |
 | --- | --- |
-| [export-pair.mjs](maxiaobang-wechat-cover/scripts/export-pair.mjs) | 接收分别绘制的横图和方图，导出两张 PNG、缩略图和记录 |
+| [export-pair.mjs](maxiaobang-wechat-cover/scripts/export-pair.mjs) | 接收分别绘制的横图和方图，导出两张 PNG、微信上传 JPG、缩略图和记录 |
+| [export-upload.mjs](maxiaobang-wechat-cover/scripts/export-upload.mjs) | 已有横图与方卡时直接合成 2680×800 JPG |
 | [export-cover.mjs](maxiaobang-wechat-cover/scripts/export-cover.mjs) | 导出单张封面，支持指定尺寸 |
 
 下面的命令在仓库根目录执行。先把两张原图和两份提示词放到同一目录，并按实际画面修改图片描述。
@@ -326,7 +341,7 @@ https://github.com/maxiaobang7/Maxiaobang-WeChat-Cover/tree/main/maxiaobang-wech
 node maxiaobang-wechat-cover/scripts/export-pair.mjs --wide wide.png --square square.png --wide-prompt wide.txt --square-prompt square.txt --wide-alt "橙色机器人低头写答案，青蓝机器人瞟向同桌" --square-alt "青蓝机器人从右上方看向左下角的笔尖" --article "同一份资料，两个 AI 谁答得更好？" --focus "黄笔已经落纸，红笔还悬着" --out covers/duel-v1
 ```
 
-脚本处理已有图片，不调用绘图模型。导出后可以在 `wide/` 和 `square/` 里分别找到成图、预览、提示词和记录。`pair.json` 保存两张图的关联信息。更多参数和目录示例见 [导出说明](maxiaobang-wechat-cover/references/export.md)。
+脚本处理已有图片，不调用绘图模型。导出后可以在 `wide/` 和 `square/` 里分别找到成图、预览、提示词和记录。`pair.json` 保存图片的关联信息和上传图的裁剪坐标。只需要两张 PNG 时加 `--no-upload`。更多参数和目录示例见 [导出说明](maxiaobang-wechat-cover/references/export.md)。
 
 </details>
 
